@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>steplog（デモ版）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header><span class="logo">steplog</span><span class="demo">デモ版（AIなし）</span></header>
+  <main id="view"></main>
+  <nav>
+    <button data-v="home" onclick="go('home')">🏠<small>ホーム</small></button>
+    <button class="plus" onclick="go('new')">＋</button>
+    <button data-v="records" onclick="go('records')">📒<small>進行状況</small></button>
+    <button data-v="trophy" onclick="go('trophy')">🏆<small>実績</small></button>
+  </nav>
+</div>
+<div id="fx" class="fx" hidden></div>
+<canvas id="cv"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
